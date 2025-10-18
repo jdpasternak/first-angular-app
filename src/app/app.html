@@ -1,0 +1,11 @@
+<main class="m-4">
+  <h1>Welcome to {{ title() }}!</h1>
+  <div class="m-5">
+    <p>Count: {{ count() }}</p>
+
+    <div class="flex space-x-1">
+      <app-custom-button buttonText="-" (click)="handleDecrease()" />
+      <app-custom-button buttonText="+" (click)="handleIncrease()" />
+    </div>
+  </div>
+</main>
